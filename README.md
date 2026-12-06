@@ -16,7 +16,17 @@ At the same time, automated milk vending systems can be difficult for a small op
 
 **The opportunity:** build a modular, maintainable and cost-conscious system that combines simple dairy record management with a path towards automated local milk dispensing.
 
-## 2. The proposed solution
+## 2. The affordability proposition
+
+The project is being designed around a practical investment comparison: a small dairy operator who is considering an entry-level milking machine at an approximate budget of **₹20,000** may also want to consider investing in digital dairy operations and local milk distribution infrastructure.
+
+DairyTrack's ambition is to develop a complete dairy-management and automated dispensing system around that same approximate budget — combining customer and transaction management, digital records and a milk-dispensing machine.
+
+**₹20,000 is an initial target-market benchmark supplied by the project founder, not a verified Tamil Nadu market average or a proven system selling price.** The actual price and feasibility must be established through local supplier quotations, a detailed bill of materials, installation and maintenance estimates, and prototype testing.
+
+This is not a claim that a dispensing system replaces a milking machine. The two perform different jobs: one supports milk extraction from cattle; DairyTrack is intended to support dairy record management, customer transactions, dispensing and local sales.
+
+## 3. The proposed solution
 
 DairyTrack is being developed as two complementary modules:
 
@@ -25,7 +35,7 @@ DairyTrack is being developed as two complementary modules:
 
 The planned next generation will bring these modules together through an ESP32-based controller and a lightweight web application.
 
-## 3. What has been built
+## 4. What has been built
 
 ### A. DairyTrack mobile application — developed
 
@@ -69,7 +79,7 @@ The current prototype uses pump run-time calibration as an initial dispensing ap
 
 ---
 
-## 4. Next-generation system architecture
+## 5. Next-generation system architecture
 
 The next major milestone is to migrate the machine controller from the initial Arduino Uno prototype to an **ESP32-based connected controller**.
 
@@ -114,7 +124,7 @@ The ESP32 is planned because its integrated Wi-Fi and processing capabilities ca
 
 ---
 
-## 5. Advanced features on the development roadmap
+## 6. Advanced features on the development roadmap
 
 These are proposed capabilities. They should not be interpreted as already implemented.
 
@@ -137,7 +147,7 @@ These are proposed capabilities. They should not be interpreted as already imple
 
 Features involving payments, cloud services, measurement sensors and quality monitoring will require implementation, security review, calibration and field testing.
 
-## 6. Engineering priorities
+## 7. Engineering priorities
 
 The project will progress through measurable engineering milestones:
 
@@ -150,13 +160,13 @@ The project will progress through measurable engineering milestones:
 7. **Safety and hygiene:** design appropriate food-contact materials, cleanability, electrical protection, temperature monitoring and operating procedures.
 8. **Pilot testing:** test with a small number of local dairy operators, gather feedback and measure reliability, usability and operating cost.
 
-## 7. Who this is for
+## 8. Who this is for
 
 The initial target users are small dairy farmers, local milk vendors and small dairy units — especially operators who need practical tools rather than expensive enterprise systems.
 
 The initial field-learning goal is to understand the needs of small dairy units in Tamil Nadu, including farms with approximately 5–10 cattle. This is a target user group, not a claim that the system has already been deployed across farms.
 
-## 8. Expected impact
+## 9. Expected impact
 
 DairyTrack aims to make digital dairy management and automated local milk distribution more accessible to small operators.
 
@@ -171,7 +181,7 @@ Potential outcomes to validate through field pilots include:
 
 The system is not intended to increase milk production by itself or to guarantee milk safety. Those outcomes depend on farming practices, handling, storage, equipment design and validated operating procedures.
 
-## 9. Technology stack
+## 10. Technology stack
 
 | Layer | Current / planned technology |
 |---|---|
@@ -188,7 +198,7 @@ The system is not intended to increase milk production by itself or to guarantee
 | Central services (planned) | Secure backend and cloud database |
 | Digital payments (planned) | UPI / payment gateway integration |
 
-## 10. Project principles
+## 11. Project principles
 
 - **Affordable by design:** prioritise accessible components and practical deployment costs.
 - **Useful for small operators:** build around real dairy workflows, not unnecessary complexity.
@@ -196,7 +206,7 @@ The system is not intended to increase milk production by itself or to guarantee
 - **Transparent development:** distinguish working features from planned features.
 - **Responsible deployment:** validate dispensing accuracy, food hygiene, electrical safety, data security and payment handling before field use.
 
-## 11. Current status at a glance
+## 12. Current status at a glance
 
 | Workstream | Status |
 |---|---|
@@ -211,7 +221,7 @@ The system is not intended to increase milk production by itself or to guarantee
 | Digital wallet and UPI | Planned |
 | Field pilot with small dairy units | Future milestone |
 
-## 12. About this repository
+## 13. About this repository
 
 This repository is the public project portfolio for DairyTrack. It documents the problem, the prototypes, the system architecture and the development roadmap.
 
@@ -229,7 +239,7 @@ The original application source code is maintained separately. This portfolio wi
 *Built as an ongoing independent innovation project. The project is under development; roadmap items are proposed and subject to testing and iteration.*
 
 
-## 13. Explore the project documentation
+## 14. Explore the project documentation
 
 - [Problem & Solution](docs/PROBLEM_AND_SOLUTION.md) — target users, operational problem, solution concept and expected value.
 - [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md) — current app and hardware design, proposed connected architecture, transaction lifecycle and security considerations.

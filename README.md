@@ -18,13 +18,11 @@ At the same time, automated milk vending systems can be difficult for a small op
 
 ## 2. The affordability proposition
 
-The project is being designed around a practical investment comparison: a small dairy operator who is considering an entry-level milking machine at an approximate budget of **₹20,000** may also want to consider investing in digital dairy operations and local milk distribution infrastructure.
+The project is designed around a practical investment comparison: instead of investing only in a single piece of entry-level dairy equipment, could a small dairy operator access a broader digital dairy-management and local milk-distribution ecosystem for a comparable investment?
 
-DairyTrack's ambition is to develop a complete dairy-management and automated dispensing system around that same approximate budget — combining customer and transaction management, digital records and a milk-dispensing machine.
+DairyTrack aims to bring together customer and transaction management, digital records, automated milk dispensing and local selling workflows in one affordable, modular system.
 
-**₹20,000 is an initial target-market benchmark supplied by the project founder, not a verified Tamil Nadu market average or a proven system selling price.** The actual price and feasibility must be established through local supplier quotations, a detailed bill of materials, installation and maintenance estimates, and prototype testing.
-
-This is not a claim that a dispensing system replaces a milking machine. The two perform different jobs: one supports milk extraction from cattle; DairyTrack is intended to support dairy record management, customer transactions, dispensing and local sales.
+This is not a claim that a dispensing system replaces a milking machine. The two perform different jobs: one supports milk extraction from cattle; DairyTrack is intended to support dairy record management, customer transactions, dispensing and local sales. The affordability target will be validated through a detailed bill of materials, supplier quotations, installation and maintenance estimates, and prototype testing.
 
 ## 3. The proposed solution
 

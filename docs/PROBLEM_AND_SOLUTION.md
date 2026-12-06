@@ -14,7 +14,17 @@ Common operational challenges that this project is designed to investigate inclu
 
 These are the problem areas DairyTrack is designed to address. Their frequency, cost and severity must be validated through conversations and pilot testing with local dairy operators; they are not presented as measured survey findings.
 
-## 2. Who we are designing for
+## 2. The affordability proposition
+
+The founder's initial market hypothesis is that an entry-level milking machine in Tamil Nadu may be considered at an approximate budget of **₹20,000**. DairyTrack aims to develop a complete digital dairy-management and automated milk-dispensing ecosystem around a comparable investment level.
+
+The intended package would combine dairy records, customer management, transaction and billing workflows, and a physical milk-dispensing system. The aim is to give a small dairy operator a broader digital business capability for a similar equipment-investment budget.
+
+This is an initial affordability target, not a verified market average, confirmed competitor price or proven DairyTrack selling price. It must be validated using current local supplier quotations and a detailed bill of materials, including installation, maintenance, connectivity and operating costs.
+
+A milking machine and a milk-dispensing system perform different functions. DairyTrack is not presented as a replacement for equipment used to extract milk from cattle; it is a proposed investment alternative focused on managing, dispensing and selling milk.
+
+## 3. Who we are designing for
 
 The initial intended users are:
 
@@ -25,7 +35,7 @@ The initial intended users are:
 
 An early target segment is small farms with approximately 5–10 cattle. This is a design focus, not a claim that the product has already been deployed with this group.
 
-## 3. The solution: two complementary modules
+## 4. The solution: two complementary modules
 
 DairyTrack combines a digital record-management application with a physical milk-dispensing prototype.
 
@@ -60,7 +70,7 @@ The prototype explores customer identification using an RFID card, quantity or a
 
 The application and the Arduino prototype currently operate as separate prototypes. They have not yet been integrated into one connected product.
 
-## 4. Why combine software and hardware?
+## 5. Why combine software and hardware?
 
 A digital application can organise records, but it does not by itself automate the physical dispensing process. A dispensing machine can automate a physical operation, but without reliable records it may be harder for an operator to review customer activity and transactions.
 
@@ -73,7 +83,7 @@ The project explores how these two capabilities could work together:
 
 These are integration goals. They depend on the next engineering stages and have not yet been demonstrated as one end-to-end system.
 
-## 5. Next-stage solution
+## 6. Next-stage solution
 
 The next major milestone is an ESP32-based machine controller with Wi-Fi connectivity and a lightweight browser-based interface.
 
@@ -87,7 +97,7 @@ The intended flow is:
 
 Local IP access is limited to the local network. Remote access and cloud synchronisation require additional internet connectivity, backend services, authentication and security controls.
 
-## 6. Expected value to validate
+## 7. Expected value to validate
 
 The project aims to test whether an affordable, modular system can:
 
@@ -99,7 +109,7 @@ The project aims to test whether an affordable, modular system can:
 
 The project does not claim to increase milk production or guarantee milk safety. Food safety depends on sourcing, handling, storage, equipment materials, cleaning and validated operating procedures.
 
-## 7. How we will learn from users
+## 8. How we will learn from users
 
 Before wider deployment, the project should be evaluated with a small number of local dairy operators and customers.
 
@@ -114,7 +124,7 @@ Key questions include:
 
 The answers should shape the product rather than assuming one design will suit every dairy business.
 
-## 8. Guiding principle
+## 9. Guiding principle
 
 **Useful technology should be accessible to the people who need it most.**
 

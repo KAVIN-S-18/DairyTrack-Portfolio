@@ -11,6 +11,12 @@ This roadmap turns the DairyTrack vision into testable engineering milestones. I
 - **Planned:** proposed work that still requires implementation and testing.
 - **Future:** a longer-term capability dependent on earlier milestones.
 
+## Commercial affordability target — validate before claiming
+
+The founder's initial positioning compares DairyTrack's target investment with an approximate **₹20,000** budget for an entry-level milking machine in Tamil Nadu. The ambition is to deliver a broader digital dairy-management and milk-dispensing ecosystem around a comparable budget.
+
+This is a target to investigate, not a verified market average or a confirmed product cost. Before using it as a public price claim, collect dated local supplier quotations and calculate the full system bill of materials, assembly, enclosure, installation, connectivity, maintenance and support costs. Also compare like-for-like scope carefully: a milking machine extracts milk; DairyTrack is designed to manage records, dispensing and sales.
+
 ## Milestone 1 — Digital dairy management application
 
 **Status: Developed**

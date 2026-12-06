@@ -227,3 +227,11 @@ The original application source code is maintained separately. This portfolio wi
 ---
 
 *Built as an ongoing independent innovation project. The project is under development; roadmap items are proposed and subject to testing and iteration.*
+
+
+## 13. Explore the project documentation
+
+- [Problem & Solution](docs/PROBLEM_AND_SOLUTION.md) — target users, operational problem, solution concept and expected value.
+- [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md) — current app and hardware design, proposed connected architecture, transaction lifecycle and security considerations.
+- [Development Roadmap](docs/DEVELOPMENT_ROADMAP.md) — completed prototypes, next engineering milestones, risks and validation plan.
+

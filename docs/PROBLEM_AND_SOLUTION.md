@@ -16,11 +16,11 @@ These are the problem areas DairyTrack is designed to address. Their frequency, 
 
 ## 2. The affordability proposition
 
-The founder's initial market hypothesis is that an entry-level milking machine in Tamil Nadu may be considered at an approximate budget of **₹20,000**. DairyTrack aims to develop a complete digital dairy-management and automated milk-dispensing ecosystem around a comparable investment level.
+The project's affordability hypothesis is that the investment a small dairy operator might otherwise allocate to a single entry-level piece of dairy equipment could support a broader digital dairy-management and automated milk-dispensing ecosystem.
 
-The intended package would combine dairy records, customer management, transaction and billing workflows, and a physical milk-dispensing system. The aim is to give a small dairy operator a broader digital business capability for a similar equipment-investment budget.
+The intended package would combine dairy records, customer management, transaction and billing workflows, and a physical milk-dispensing system. The aim is to provide a small dairy operator with more complete digital business capabilities for a comparable equipment-investment level.
 
-This is an initial affordability target, not a verified market average, confirmed competitor price or proven DairyTrack selling price. It must be validated using current local supplier quotations and a detailed bill of materials, including installation, maintenance, connectivity and operating costs.
+This is a design and cost target, not a verified market average or a confirmed product selling price. It must be validated using supplier quotations and a detailed bill of materials, including installation, maintenance, connectivity and operating costs.
 
 A milking machine and a milk-dispensing system perform different functions. DairyTrack is not presented as a replacement for equipment used to extract milk from cattle; it is a proposed investment alternative focused on managing, dispensing and selling milk.
 
